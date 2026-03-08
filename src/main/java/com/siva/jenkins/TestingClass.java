@@ -2,5 +2,8 @@ package com.siva.jenkins;
 
 public class TestingClass {
 
-    System.out.println("Siva Kumar");
+    public static void main(String[] args){
+        System.out.print("Siva Kumar");
+    }
+
 }
